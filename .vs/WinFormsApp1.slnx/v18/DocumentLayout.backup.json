@@ -1,0 +1,497 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|c:\\users\\skarp\\source\\repos\\winformsapp1\\winformsapp1\\forms\\vehiclespage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\forms\\vehiclespage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|c:\\users\\skarp\\source\\repos\\winformsapp1\\winformsapp1\\forms\\documentspage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\forms\\documentspage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|c:\\users\\skarp\\source\\repos\\winformsapp1\\winformsapp1\\services\\applicationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\services\\applicationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\winformsapp1\\forms\\applicationcreateform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\forms\\applicationcreateform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|c:\\users\\skarp\\source\\repos\\winformsapp1\\winformsapp1\\database\\gai_registrationdb.sql||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\database\\gai_registrationdb.sql||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|c:\\users\\skarp\\source\\repos\\winformsapp1\\winformsapp1\\services\\documentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\services\\documentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|c:\\users\\skarp\\source\\repos\\winformsapp1\\winformsapp1\\models\\entities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\models\\entities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|c:\\users\\skarp\\source\\repos\\winformsapp1\\winformsapp1\\models\\currentuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\models\\currentuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|c:\\users\\skarp\\source\\repos\\winformsapp1\\winformsapp1\\forms\\applicationdetailsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\forms\\applicationdetailsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|c:\\users\\skarp\\source\\repos\\winformsapp1\\winformsapp1\\services\\checkservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\services\\checkservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|c:\\users\\skarp\\source\\repos\\winformsapp1\\winformsapp1\\forms\\platespage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\forms\\platespage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|c:\\users\\skarp\\source\\repos\\winformsapp1\\winformsapp1\\forms\\ownerspage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\forms\\ownerspage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|c:\\users\\skarp\\source\\repos\\winformsapp1\\winformsapp1\\forms\\employeespage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\forms\\employeespage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|c:\\users\\skarp\\source\\repos\\winformsapp1\\winformsapp1\\forms\\directoriespage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\forms\\directoriespage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|c:\\users\\skarp\\source\\repos\\winformsapp1\\winformsapp1\\forms\\auditpage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\forms\\auditpage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|c:\\users\\skarp\\source\\repos\\winformsapp1\\winformsapp1\\forms\\applicationspage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\forms\\applicationspage.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|c:\\users\\skarp\\source\\repos\\winformsapp1\\winformsapp1\\forms\\adddocumentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\forms\\adddocumentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\winformsapp1\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC940A50-2D0D-40C8-BE2F-9B4DAE8051E0}|WinFormsApp1\\WinFormsApp1.csproj|C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\winformsapp1\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DC940A50-2D0D-40C8-BE2F-9B4DAE8051E0}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\forms\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\winformsapp1\\forms\\directoryeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\forms\\directoryeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC940A50-2D0D-40C8-BE2F-9B4DAE8051E0}|WinFormsApp1\\WinFormsApp1.csproj|C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\winformsapp1\\forms\\directoryeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DC940A50-2D0D-40C8-BE2F-9B4DAE8051E0}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\forms\\directoryeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|c:\\users\\skarp\\source\\repos\\winformsapp1\\winformsapp1\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC940A50-2D0D-40C8-BE2F-9B4DAE8051E0}|WinFormsApp1\\WinFormsApp1.csproj|C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\winformsapp1\\forms\\applicationdetailsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DC940A50-2D0D-40C8-BE2F-9B4DAE8051E0}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\forms\\applicationdetailsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC940A50-2D0D-40C8-BE2F-9B4DAE8051E0}|WinFormsApp1\\WinFormsApp1.csproj|C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\winformsapp1\\forms\\adddocumentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DC940A50-2D0D-40C8-BE2F-9B4DAE8051E0}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\forms\\adddocumentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC940A50-2D0D-40C8-BE2F-9B4DAE8051E0}|WinFormsApp1\\WinFormsApp1.csproj|C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\winformsapp1\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DC940A50-2D0D-40C8-BE2F-9B4DAE8051E0}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\forms\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC940A50-2D0D-40C8-BE2F-9B4DAE8051E0}|WinFormsApp1\\WinFormsApp1.csproj|C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\winformsapp1\\forms\\vehicleeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DC940A50-2D0D-40C8-BE2F-9B4DAE8051E0}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\forms\\vehicleeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC940A50-2D0D-40C8-BE2F-9B4DAE8051E0}|WinFormsApp1\\WinFormsApp1.csproj|C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\winformsapp1\\forms\\employeeeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DC940A50-2D0D-40C8-BE2F-9B4DAE8051E0}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\forms\\employeeeditform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|c:\\users\\skarp\\source\\repos\\winformsapp1\\winformsapp1\\appconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\appconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|c:\\users\\skarp\\source\\repos\\winformsapp1\\winformsapp1\\data\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BC150CE2-BC7F-BB20-899B-A29BED553BB8}|WinFormsApp1\\WinFormsApp1.csproj|solutionrelative:winformsapp1\\data\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DocumentService.cs",
+              "DocumentMoniker": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Services\\DocumentService.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Services\\DocumentService.cs",
+              "ToolTip": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Services\\DocumentService.cs",
+              "RelativeToolTip": "WinFormsApp1\\Services\\DocumentService.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T17:44:22.666Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VehiclesPage.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\VehiclesPage.Designer.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Forms\\VehiclesPage.Designer.cs",
+              "ToolTip": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\VehiclesPage.Designer.cs",
+              "RelativeToolTip": "WinFormsApp1\\Forms\\VehiclesPage.Designer.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAhwBMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T09:41:50.704Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationService.cs",
+              "DocumentMoniker": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Services\\ApplicationService.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Services\\ApplicationService.cs",
+              "ToolTip": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Services\\ApplicationService.cs",
+              "RelativeToolTip": "WinFormsApp1\\Services\\ApplicationService.cs",
+              "ViewState": "AgIAADYBAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T17:58:14.759Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplicationDetailsForm.cs",
+              "DocumentMoniker": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\ApplicationDetailsForm.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Forms\\ApplicationDetailsForm.cs",
+              "ToolTip": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\ApplicationDetailsForm.cs",
+              "RelativeToolTip": "WinFormsApp1\\Forms\\ApplicationDetailsForm.cs",
+              "ViewState": "AgIAAL4BAAAAAAAAAAAnwMwBAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T09:51:43.431Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CheckService.cs",
+              "DocumentMoniker": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Services\\CheckService.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Services\\CheckService.cs",
+              "ToolTip": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Services\\CheckService.cs",
+              "RelativeToolTip": "WinFormsApp1\\Services\\CheckService.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAAABUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T09:51:15.142Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DocumentsPage.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\DocumentsPage.Designer.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Forms\\DocumentsPage.Designer.cs",
+              "ToolTip": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\DocumentsPage.Designer.cs",
+              "RelativeToolTip": "WinFormsApp1\\Forms\\DocumentsPage.Designer.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAA6wBsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T09:41:21.638Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DirectoriesPage.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\DirectoriesPage.Designer.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Forms\\DirectoriesPage.Designer.cs",
+              "ToolTip": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\DirectoriesPage.Designer.cs",
+              "RelativeToolTip": "WinFormsApp1\\Forms\\DirectoriesPage.Designer.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA6wBoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T09:41:15.225Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GAI_RegistrationDB.sql",
+              "DocumentMoniker": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Database\\GAI_RegistrationDB.sql",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Database\\GAI_RegistrationDB.sql",
+              "ToolTip": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Database\\GAI_RegistrationDB.sql",
+              "RelativeToolTip": "WinFormsApp1\\Database\\GAI_RegistrationDB.sql",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-12-07T18:04:24.063Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CurrentUser.cs",
+              "DocumentMoniker": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Models\\CurrentUser.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Models\\CurrentUser.cs",
+              "ToolTip": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Models\\CurrentUser.cs",
+              "RelativeToolTip": "WinFormsApp1\\Models\\CurrentUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T17:44:01.696Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Entities.cs",
+              "DocumentMoniker": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Models\\Entities.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Models\\Entities.cs",
+              "ToolTip": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Models\\Entities.cs",
+              "RelativeToolTip": "WinFormsApp1\\Models\\Entities.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T17:44:08.739Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AuditPage.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\AuditPage.Designer.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Forms\\AuditPage.Designer.cs",
+              "ToolTip": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\AuditPage.Designer.cs",
+              "RelativeToolTip": "WinFormsApp1\\Forms\\AuditPage.Designer.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAABkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T09:41:12.197Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ApplicationsPage.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\ApplicationsPage.Designer.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Forms\\ApplicationsPage.Designer.cs",
+              "ToolTip": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\ApplicationsPage.Designer.cs",
+              "RelativeToolTip": "WinFormsApp1\\Forms\\ApplicationsPage.Designer.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAACEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T09:40:56.445Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EmployeesPage.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\EmployeesPage.Designer.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Forms\\EmployeesPage.Designer.cs",
+              "ToolTip": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\EmployeesPage.Designer.cs",
+              "RelativeToolTip": "WinFormsApp1\\Forms\\EmployeesPage.Designer.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAABoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T09:41:31.815Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OwnersPage.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\OwnersPage.Designer.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Forms\\OwnersPage.Designer.cs",
+              "ToolTip": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\OwnersPage.Designer.cs",
+              "RelativeToolTip": "WinFormsApp1\\Forms\\OwnersPage.Designer.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAIAxwBkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T09:41:40.175Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PlatesPage.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\PlatesPage.Designer.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Forms\\PlatesPage.Designer.cs",
+              "ToolTip": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\PlatesPage.Designer.cs",
+              "RelativeToolTip": "WinFormsApp1\\Forms\\PlatesPage.Designer.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAAB0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T09:41:45.594Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AddDocumentForm.cs",
+              "DocumentMoniker": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\AddDocumentForm.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Forms\\AddDocumentForm.cs",
+              "ToolTip": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\AddDocumentForm.cs",
+              "RelativeToolTip": "WinFormsApp1\\Forms\\AddDocumentForm.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAgwFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:30:19.12Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Forms\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\LoginForm.cs",
+              "RelativeToolTip": "WinFormsApp1\\Forms\\LoginForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:11:16.778Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "AppConfig.cs",
+              "DocumentMoniker": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\AppConfig.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\AppConfig.cs",
+              "ToolTip": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\AppConfig.cs",
+              "RelativeToolTip": "WinFormsApp1\\AppConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:04:54.718Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Db.cs",
+              "DocumentMoniker": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Data\\Db.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Data\\Db.cs",
+              "ToolTip": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Data\\Db.cs",
+              "RelativeToolTip": "WinFormsApp1\\Data\\Db.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:04:47.366Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationCreateForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\ApplicationCreateForm.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Forms\\ApplicationCreateForm.cs",
+              "ToolTip": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\ApplicationCreateForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "WinFormsApp1\\Forms\\ApplicationCreateForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:30:23.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Forms\\MainForm.cs",
+              "ToolTip": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "WinFormsApp1\\Forms\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T09:39:55.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "DirectoryEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\DirectoryEditForm.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Forms\\DirectoryEditForm.cs",
+              "ToolTip": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\DirectoryEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "WinFormsApp1\\Forms\\DirectoryEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T09:39:49.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DirectoryEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\DirectoryEditForm.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Forms\\DirectoryEditForm.cs",
+              "ToolTip": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\DirectoryEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "WinFormsApp1\\Forms\\DirectoryEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:09:44.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "EmployeeEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\EmployeeEditForm.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Forms\\EmployeeEditForm.cs",
+              "ToolTip": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\EmployeeEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "WinFormsApp1\\Forms\\EmployeeEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:09:40.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\MainForm.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Forms\\MainForm.cs",
+              "ToolTip": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "WinFormsApp1\\Forms\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:09:30.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ApplicationDetailsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\ApplicationDetailsForm.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Forms\\ApplicationDetailsForm.cs",
+              "ToolTip": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\ApplicationDetailsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "WinFormsApp1\\Forms\\ApplicationDetailsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:30:27.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "VehicleEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\VehicleEditForm.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Forms\\VehicleEditForm.cs",
+              "ToolTip": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\VehicleEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "WinFormsApp1\\Forms\\VehicleEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:09:23.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AddDocumentForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\AddDocumentForm.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Forms\\AddDocumentForm.cs",
+              "ToolTip": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\AddDocumentForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "WinFormsApp1\\Forms\\AddDocumentForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:03:55.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\LoginForm.cs",
+              "RelativeDocumentMoniker": "WinFormsApp1\\Forms\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\skarp\\source\\repos\\WinFormsApp1\\WinFormsApp1\\Forms\\LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "WinFormsApp1\\Forms\\LoginForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T18:11:12.366Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
